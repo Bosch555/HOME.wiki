@@ -1,0 +1,2 @@
+
+Since childhood, I adore technology and everything related to it. That's why I work for the best company selling household appliances - https://www.bosch-home.com.ua/uk/ . I fully share the values of the Bosch company. I believe that humanity should treat nature with care, save resources - electricity, water.
